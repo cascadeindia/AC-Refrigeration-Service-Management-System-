@@ -1,0 +1,57 @@
+Now /book  Book Service page for this we nned to make this tables and Workflow : ( 
+
+1. Add tables like 'ServiceMaster' 'ServiceBookingDatils' 'tblPayment' 'CityMaster' 'villageMaster' 
+    'PaymentLog'
+2. Plen :- 
+  {ServiceMaster:  in this table we Store serviceMaster like AC Repair , Gas Filling, Installation
+ and Much more and its Description like : Expert diagnosis & quick fixes for all AC issues. , Top-up or full refill with high-quality refrigerant.
+ check_circle , Professional setup for new units with warranty.
+ 
+ columns like ServiceID , ServiceName , ServiceDescription , ServiceIcon , IsActive, CreatedDate, UpdatedDate, CreatedBy, UpdatedBy  : and add new columns id needed  }
+
+ {
+    ServiceBookingDatils : in this table we store service booking details like 
+    columns like BookingID , ServiceID , CustomerID , BookingDate , BookingTime , BookingLocation , BookingStatus , BookingAmount , BookingDescription , BookingIcon , IsPaid , IsCompleted , IsCancelled , CreatedDate, UpdatedDate, CreatedBy, UpdatedBy  : and add new columns id needed 
+    also cloudnaery Image ID : 
+ }
+    
+ {
+    tblPayment : in this table we store payment details like 
+    columns like PaymentID , BookingID , PaymentDate , UPI, Bank, Cash, TotalAmount , PaymentStatus , PaymentDescription , PaymentIcon , IsPaid , IsCompleted , IsCancelled , CreatedDate, UpdatedDate, CreatedBy, UpdatedBy  : and add new columns id needed  }
+ {
+    CityMAster : in this table we store city details like 
+    columns like CityID , CityName , CityDescription , CityIcon , IsActive 
+ }
+ {
+    villageMaster : in this table we store village details like 
+    columns like VillageID , VillageName ,CityID, Pincode,  VillageDescription , VillageIcon , IsActive 
+ }
+ {
+    PaymentLog : in this table we store payment log details like 
+    columns like PaymentLogID , PaymentID , PaymentDate , UPI, Bank, Cash, TotalAmount , PaymentStatus , PaymentDescription , PaymentIcon , IsPaid , IsCompleted , IsCancelled , CreatedDate, UpdatedDate, CreatedBy, UpdatedBy  : and add new columns id needed 
+ }
+
+ 3. Workflow :- 
+ 
+ /book
+ {
+    What service do you need?  : in this we can choose Service like AC Repair , Gas Filling, Installation,
+    select data and time  : IF this data and time selccted by Othe then we can show this data and time in the alraady Schedule Can You choose Different Date and Time, 
+     Users can Choose same Data But Not time ( if 4Pm time is taken then within 30 winites After we can not take this Comple But with 
+     But with a Soft Genntal Message  this slote is Book but we can take this slot after But this Slote is already Book If You face Some Delay So We are appologised For this ) 
+
+     Service Location : in this we can choose Service Location like City (city is Conform Like Sinner So we can not need to Enter By default: If user wan then he can chnage it ), Village ( load for Databse For suggestion but if not avaialble then User can User Input it: Every time If we get Diffrent Village  name then we can save it in databse), Pincode
+
+     Location    : On this section user can Choose Direct Location or user Input : 
+
+
+     then Conform : 
+
+
+
+     Price is Not Confirm :  So the Price is Decided After the Service is Completed and Payment is Done 
+     
+     then admin can Set the Amount of thet service and  then he can easily Save it : 
+ }
+
+), 
